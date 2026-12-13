@@ -1,0 +1,21 @@
+# Id;Name;Category;Price;Quantity
+1;Porcelain Dinner Plate;Plates;8.50;120
+2;Porcelain Dessert Plate;Plates;6.00;90
+3;Glass Soup Bowl;Bowls;5.25;75
+4;Ceramic Coffee Mug;Cups;4.99;200
+5;Glass Tea Cup;Cups;3.75;150
+6;Stainless Steel Fork;Cutlery;1.80;400
+7;Stainless Steel Knife;Cutlery;2.10;350
+8;Stainless Steel Spoon;Cutlery;1.70;420
+9;Crystal Wine Glass;Glassware;9.90;60
+10;Drinking Glass Set;Glassware;14.50;45
+11;Non-stick Frying Pan;Cookware;24.99;30
+12;Stainless Steel Saucepan;Cookware;32.00;25
+13;Cast Iron Skillet;Cookware;39.90;18
+14;Bamboo Cutting Board;Kitchen Tools;12.40;55
+15;Silicone Spatula;Kitchen Tools;4.20;140
+16;Glass Food Container;Storage;7.80;95
+17;Plastic Lunch Box;Storage;5.60;110
+18;Cotton Kitchen Towel;Textiles;3.20;210
+19;Ceramic Teapot;Teaware;18.75;0
+20;Salad Serving Set;Serving;11.30;40
